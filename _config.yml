@@ -1,0 +1,50 @@
+title: Seven Yards Back
+tagline: Deep Dives Into Sports' Most Interesting Stats
+byline: A Blog By Justin Stombler
+description: Seven Yards Back is a blog focused on the analytics behind some of the most interesting aspects of sports
+author: Justin Stombler
+email: sevenyardsback@gmail.com
+lang: en_US
+
+# Switch to https://www.sevenyardsback.com when the custom domain goes live.
+url: https://sevenyardsback.github.io
+baseurl: ""
+
+logo: /assets/images/logo.jpg
+
+social:
+  twitter: https://twitter.com/SevenYardsBack/
+  linkedin: https://www.linkedin.com/in/justin-stombler/
+  github: https://github.com/Justin-Stombler/
+
+# Analytics: set one (or both). Leave blank to disable.
+goatcounter: ""        # e.g. "sevenyardsback" -> https://sevenyardsback.goatcounter.com
+google_analytics: ""   # e.g. "G-XXXXXXXXXX"
+
+markdown: kramdown
+permalink: /post/:slug/
+timezone: America/New_York
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - node_modules
