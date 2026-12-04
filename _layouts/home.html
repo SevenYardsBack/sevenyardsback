@@ -1,8 +1,31 @@
 ---
 layout: default
 ---
-<div class="post-grid">
-  {% for post in site.posts %}
-    {% include post-card.html post=post %}
+{% if site.posts.size > 0 %}
+<div class="home-kicker"><span>The latest from {{ site.title }}</span><span>{{ site.tagline }}</span></div>
+<section class="featured" aria-label="Featured articles" data-featured>
+  {% for post in site.posts limit:3 %}
+  <article class="featured-slide"{% unless forloop.first %} hidden{% endunless %}>
+    {% if post.image %}<img class="featured-image" src="{{ post.image | relative_url }}" alt=""{% unless forloop.first %} loading="lazy"{% endunless %}>{% endif %}
+    <div class="featured-content">
+      <p class="eyebrow">Featured analysis</p>
+      <h1 class="featured-title">{{ post.title | escape }}</h1>
+      <p class="featured-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time><span>{{ post.read_time | default: 5 }} min read</span></p>
+      <a class="featured-link" href="{{ post.url | relative_url }}">Read the story <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
   {% endfor %}
-</div>
+</section>
+{% endif %}
+
+<section class="latest-posts" aria-labelledby="latest-heading">
+  <div class="section-heading">
+    <h2 id="latest-heading">Latest analysis</h2>
+    <span>All stories</span>
+  </div>
+  <div class="post-grid">
+    {% for post in site.posts %}
+      {% include post-card.html post=post %}
+    {% endfor %}
+  </div>
+</section>

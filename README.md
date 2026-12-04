@@ -35,6 +35,10 @@ bundle exec jekyll serve          # http://127.0.0.1:4000/sevenyardsback/
 
 The GitHub Pages project site uses `/sevenyardsback` as its `baseurl`. When moving to the custom domain, change `url` to `https://www.sevenyardsback.com` and set `baseurl` to an empty string in `_config.yml`.
 
+The homepage automatically features the three newest posts, rotating every five seconds. Rotation pauses while hovering over or focusing the feature, and is disabled for visitors who prefer reduced motion. All posts remain available in the article list below, even without JavaScript.
+
+On wide screens, article images in their own Markdown paragraphs can extend beyond the reading column. A slim indicator near the right edge shows reading progress through the article.
+
 ## Analytics
 
 Set `goatcounter` or `google_analytics` in `_config.yml`. Tracking only loads in the production build.
