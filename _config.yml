@@ -6,9 +6,10 @@ author: Justin Stombler
 email: sevenyardsback@gmail.com
 lang: en_US
 
-# Switch to https://www.sevenyardsback.com when the custom domain goes live.
+# When the custom domain goes live, set url to https://www.sevenyardsback.com
+# and baseurl to "".
 url: https://sevenyardsback.github.io
-baseurl: ""
+baseurl: /sevenyardsback
 
 logo: /assets/images/logo.jpg
 

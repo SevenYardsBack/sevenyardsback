@@ -25,7 +25,7 @@ By total WAR from the start of his career to the present day, he ranks merely 24
 
 With minimal exaggeration, Mark Belanger could *not* hit. Almost at all. Here's the same group of players from above, with added batting statistics.
 
-![A table depicting career batting baseball statistics](/assets/images/posts/mark-belanger/chart-1.png)
+![A table depicting career batting baseball statistics]({{ '/assets/images/posts/mark-belanger/chart-1.png' | relative_url }})
 
 How's that for a triple slash? An OBP of .300? A sub-.300 slugging? 20 career home runs?! Yuck!
 
@@ -41,15 +41,15 @@ Unfortunately, more advanced stats back up the original claim; it is, in fact, a
 
 A wRC+ of 71 means that across his career Mark Belanger was 29% worse than **the average hitter**, a prevailing attribute of his entire career. The one year Belanger hit above league average, 1976, he made his only career All-Star Game.
 
-![A table of yearly baseball stats](/assets/images/posts/mark-belanger/chart-2.png)
+![A table of yearly baseball stats]({{ '/assets/images/posts/mark-belanger/chart-2.png' | relative_url }})
 
 When compared to above-average hitters it's even worse. In fact, of the top 500 position players by WAR all time, Belanger's wRC+ is *the* *worst* (and quite comfortably too).
 
-![A scatter plot depicting baseball batting stats](/assets/images/posts/mark-belanger/chart-3.png)
+![A scatter plot depicting baseball batting stats]({{ '/assets/images/posts/mark-belanger/chart-3.png' | relative_url }})
 
 It's nothing short of a miracle that Belanger is even in this graph at all. For reference, the player with the second most career WAR with a 71 wRC+ is Clint Barmes, who finished his career with the Rockies, Astros, Pirates and Padres having amassed 7.8 WAR, good for 1,137th place since 1965.
 
-![A bar graph depicting career WAR in baseball](/assets/images/posts/mark-belanger/chart-4.png)
+![A bar graph depicting career WAR in baseball]({{ '/assets/images/posts/mark-belanger/chart-4.png' | relative_url }})
 
 So, Mark Belanger couldn't hit. And yet here he is, nearly 35 WAR in a career that certainly isn't defined by his performance at the plate. He must've been some kind of fielder.
 
@@ -61,7 +61,7 @@ Since Mark Belanger began playing baseball in 1965, a lot of players have played
 
 Here's the same group of comparable players from above, this time accompanied by their Offensive and Defensive ratings on Fangraphs.
 
-![A table containing baseball statistics](/assets/images/posts/mark-belanger/chart-5.png)
+![A table containing baseball statistics]({{ '/assets/images/posts/mark-belanger/chart-5.png' | relative_url }})
 
 Belanger's defense rating of 345.6 is dazzling. It's the 3rd highest defense rating since 1965, behind only Ozzie Smith and Yadier Molina. It isn't the only defense stat that puts Belanger in rarified air either.
 
@@ -69,7 +69,7 @@ Total Zone is a defensive metric that, at its simplest, aims to measure how many
 
 With a career Total Zone of 241, Belanger once again ranks third, this time behind Brooks Robinson (293) and Andrew Jones (253). Belanger, however, reached his total with only around 15K innings, compared to Jones's 17K and Robinson's 25K. This per-innings basis stands out particularly well when viewed amongst the shortstops of history.
 
-![A scatter plot containing baseball stats](/assets/images/posts/mark-belanger/chart-6.png)
+![A scatter plot containing baseball stats]({{ '/assets/images/posts/mark-belanger/chart-6.png' | relative_url }})
 
 Put differently, despite only being 25th all-time in career games as a shortstop, he finishes virtually tied with Ozzie Smith as the most Total Zone for a shortstop in baseball history.
 
@@ -77,11 +77,11 @@ Even further, on a per-innings basis Belanger is the *best defender of all time*
 
 By Fangraphs' Defense Metric, his 6-year peak from 1973-1978 is the highest of any player in the modern era, only challenged by Yadier Molina.
 
-![A bar chart containing baseball statistics](/assets/images/posts/mark-belanger/chart-7.png)
+![A bar chart containing baseball statistics]({{ '/assets/images/posts/mark-belanger/chart-7.png' | relative_url }})
 
 In Total Zone, his peak is second in the modern era, behind an *otherworldly* stretch by Andruw Jones. However, it still has him ahead of Ozzie Smith, Cal Ripken Jr, and other all-time defenders.
 
-![A bar graph containing baseball statistics](/assets/images/posts/mark-belanger/chart-8.png)
+![A bar graph containing baseball statistics]({{ '/assets/images/posts/mark-belanger/chart-8.png' | relative_url }})
 
 The year before his lone All-Start appearance, 1975, Belanger finished the season with an average of .226 and an OPS of .562. With his 66 wRC+; he would've finished the 2024 season as the worst qualified batter in baseball. Yet he put up a Total Zone of **35**, the *5th best season of all time.* In a year in which he hit like a player who was lucky to be in the majors at all, he put up 4.3 WAR, the second best season of his career.
 
