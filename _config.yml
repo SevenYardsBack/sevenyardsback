@@ -8,8 +8,8 @@ lang: en_US
 
 # When the custom domain goes live, set url to https://www.sevenyardsback.com
 # and baseurl to "".
-url: https://sevenyardsback.github.io
-baseurl: /sevenyardsback
+url: https://www.sevenyardsback.com
+baseurl: ""
 
 logo: /assets/images/logo.jpg
 
